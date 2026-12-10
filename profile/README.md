@@ -24,4 +24,5 @@ elf at the stove. Come back after bedtime and he is asleep.
   <img src="bedtime.gif" alt="The elf going to bed" width="132">
 </p>
 
-The print files and source code will be here as open source. They are not up yet.
+The print files are on [MakerWorld](https://makerworld.com/en/models/3638980-peeker). The source code will be here as
+open source. It is not up yet.
