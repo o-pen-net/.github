@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="o-pen-paper.svg">
-  <img src="o-pen-ink.svg" alt="O-pen" width="202">
+  <img src="o-pen-ink.svg" alt="O-pen" width="244">
 </picture>
 
 ## O-pen makes electronic toys for small children.
