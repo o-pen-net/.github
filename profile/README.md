@@ -3,7 +3,7 @@
   <img src="o-pen-ink.svg" alt="O-pen" width="244">
 </picture>
 
-## O-pen makes electronic toys for small children.
+## O-pen designs electronic toys for small children.
 
 It is pronounced “open”.
 
